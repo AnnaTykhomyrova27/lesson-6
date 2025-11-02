@@ -1,0 +1,93 @@
+*{
+    box-sizing: border-box;
+}
+.main-block{
+    width: 30vw;
+    height: 70vh;
+    margin-left: 35%;
+    text-align: center;
+    border-radius: 30px;
+    box-shadow: 0px 0px 3px #02351b,
+                0px 0px 5px #02351b,
+                0px 0px 7px #02351b,
+                0px 0px 9px #02351b;
+}
+.block-header{
+    height: 30%;
+    background-image: linear-gradient(to right bottom, #063c1d, #284f34, #44634c, #607765, #7c8c7f, #7c8b7f, #7b8b7e, #7b8a7e, #5e7463, #415e4a, #244931, #02351b);
+    border-top-left-radius: 30px;
+    border-top-right-radius: 30px;
+}
+.profile-photo{
+    width: 150px;
+    height: 150px;
+    transform: translate(-50%, -50%);
+    position: absolute;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 8px solid #b3bbb4;
+    box-shadow: 0px 0px 3px #313232,
+                0px 0px 5px #313232,
+                0px 0px 7px #313232,
+                0px 0px 9px #313232;
+}
+h1{
+    margin-top: 80px;
+    font-family: "Dancing Script", sans-serif;
+    font-size: 40px;
+    font-weight: 700;
+    color: #313232;
+}
+p{
+    width: 80%;
+    text-align: justify;
+    margin: 0 auto;
+    font-family: "Dancing Script", sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+    color: #313232;
+}
+.points{
+    display: flex;
+    justify-content: center;
+    align-items: center;   
+    gap: 40px;         
+    margin-top: 20px;
+}
+.points i{
+    margin-right: 8px;
+    font-size: 28px;
+    color: #1f5122;
+}
+.points span{
+    font-family: "Dancing Script", sans-serif;
+    font-size: 16px;
+    font-weight: 700;
+    color: #313232;
+}
+.message{
+    display: flex;
+    justify-content: center;
+    align-items: center;  
+    margin-top: 20px;
+    margin-left: 10%;
+    width: 80%;
+    height: 10%;
+    border-radius: 10px;
+    border: 2px solid #1f5122;
+    box-shadow: 0px 0px 0px #1f5122,
+                0px 0px 1px #1f5122,
+                0px 0px 3px #1f5122,
+                0px 0px 5px #1f5122;
+    background-color: #b3bbb4;
+        font-family: "Dancing Script", sans-serif;
+    font-size: 26px;
+    font-weight: 700;
+    color: #313232;
+
+}
+.message i{
+    margin-right: 8px;
+    font-size: 28px;
+    color: #1f5122;
+}
